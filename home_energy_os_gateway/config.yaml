@@ -1,16 +1,11 @@
 name: Home Energy OS Gateway
-version: "0.1.0"
+version: "0.1.1"
 slug: home_energy_os_gateway
 description: Secure read-only energy telemetry bridge from Home Assistant to Home Energy OS
 url: https://github.com/donaghleahy/home-energy-os-ha-gateway
 arch:
-  - aarch64
   - amd64
-  - armv7
-build_from:
-  aarch64: ghcr.io/home-assistant/aarch64-base:latest
-  amd64: ghcr.io/home-assistant/amd64-base:latest
-  armv7: ghcr.io/home-assistant/armv7-base:latest
+  - aarch64
 hassio_api: true
 homeassistant_api: true
 startup: services
